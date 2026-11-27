@@ -12,3 +12,6 @@ include
 
 # macOS
 .DS_Store
+
+# milvus
+milvus_demo.db

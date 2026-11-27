@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "Template repository for Python projects with uv"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "milvus-lite==3.2.2",
+    "pymilvus[milvus-lite]==3.0.3",
+]
 
 [build-system]
 requires = ["hatchling"]
