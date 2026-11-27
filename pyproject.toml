@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "milvus-lite==3.2.2",
-    "pymilvus[milvus-lite]==3.0.3",
+    "pymilvus[bulk-writer,milvus-lite]==3.0.3",
 ]
 
 [build-system]
